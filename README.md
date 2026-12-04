@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Jean Pierre 👋</h1>
 <p align="center"><img alt="Senior Software Engineer — Backend, Cloud and Distributed Systems" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=3500&amp;pause=1200&amp;color=4785D9&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Senior+Software+Engineer;Backend+%26+Cloud+Engineering;Distributed+Systems+%26+Architecture" /></p>
 <p align="center"><strong>Building reliable, scalable and maintainable software systems.</strong></p>
-<p align="center"><a href="https://www.linkedin.com/in/jeanpinares/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Let%27s_connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/jeanpinares/"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LinkedIn-Let%27s_connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a> <a href="https://dev-jeanpinares.com/"><img alt="Visit my portfolio" src="https://img.shields.io/badge/Portfolio-Visit_my_website-334155?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a></p>
 
 ---
 
@@ -58,7 +58,7 @@ Public code samples, architecture write-ups and reproducible experiments will be
 
 I'm interested in senior engineering opportunities, technical collaboration and consulting in backend systems, architecture, API integrations and cloud engineering.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/jeanpinares/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/jeanpinares/) · [Visit my portfolio](https://dev-jeanpinares.com/)
 
 ---
 
